@@ -1,0 +1,76 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #f5edd8;
+  color: #1f2937;
+  font-family: 'Manrope', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  overflow-x: hidden;
+}
+
+::selection {
+  background: #d9603b;
+  color: #f5edd8;
+}
+
+@layer components {
+  .container-x {
+    @apply mx-auto w-full max-w-7xl px-5 sm:px-8;
+  }
+
+  .section {
+    @apply relative py-20 sm:py-28;
+  }
+
+  .kicker {
+    @apply mb-4 inline-flex items-center gap-2.5 text-xs font-medium uppercase tracking-[0.34em] text-terracotta;
+  }
+
+  .display {
+    @apply font-display font-semibold leading-[1.05] tracking-[0.01em];
+  }
+
+  .heading {
+    @apply font-display font-medium tracking-[0.01em];
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-terracotta px-7 py-4 text-sm font-semibold uppercase tracking-[0.18em] text-cream shadow-glow transition-all duration-300 hover:bg-terracotta-dark active:scale-[0.97];
+  }
+
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-cream/40 bg-transparent px-7 py-4 text-sm font-semibold uppercase tracking-[0.18em] text-cream transition-all duration-300 hover:border-terracotta hover:text-terracotta-light;
+  }
+
+  .card-surface {
+    @apply rounded-sm border border-navy/10 bg-cream-light;
+  }
+
+  .badge {
+    @apply inline-flex items-center gap-2 rounded-full border border-cream/20 bg-navy/40 px-3.5 py-2 text-xs font-semibold uppercase tracking-[0.12em] text-cream backdrop-blur;
+  }
+
+  .rule-terracotta {
+    @apply h-px w-full bg-gradient-to-r from-transparent via-terracotta to-transparent;
+  }
+
+  .tnum {
+    font-variant-numeric: tabular-nums;
+    font-feature-settings: 'tnum';
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
